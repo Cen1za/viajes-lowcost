@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T08:50:52+00:00",
+  "actualizado": "2026-12-04T16:58:10+00:00",
   "nombres": {
     "madrid_chamartin->elche_av": "Madrid Chamartín → Elche AV",
     "madrid_chamartin->alicante": "Madrid Chamartín → Alicante Terminal",
@@ -376,7 +376,7 @@
       "2027-03-02": 13.0
     },
     "alicante->madrid_chamartin": {
-      "2026-12-07": 17.0,
+      "2026-12-07": 19.0,
       "2026-12-08": 29.0,
       "2026-12-14": 17.0,
       "2026-12-15": 15.0,
