@@ -1,29 +1,13 @@
 {
-  "actualizado": "2026-12-06T21:57:33+00:00",
+  "actualizado": "2026-12-06T23:19:20+00:00",
   "fuentes": [
     {
       "fuente": "ouigo",
       "ok": true,
-      "ofertas": 68,
+      "ofertas": 91,
       "descartadas": 0,
-      "duracion_s": 72.2,
+      "duracion_s": 96.24,
       "error": null
-    },
-    {
-      "fuente": "renfe",
-      "ok": false,
-      "ofertas": 0,
-      "descartadas": 0,
-      "duracion_s": 740.2,
-      "error": "TimeoutError: Locator.click: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#origin\").first\n | TimeoutError: Locator.click: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#origin\").first\n | TimeoutError: Locator.click: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#origin\").first\n"
-    },
-    {
-      "fuente": "edreams",
-      "ok": true,
-      "ofertas": 106,
-      "descartadas": 0,
-      "duracion_s": 237.32,
-      "error": "edreams: no aparecieron resultados para 2027-01-18"
     }
   ]
 }
