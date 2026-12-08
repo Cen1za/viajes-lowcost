@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T15:56:12+00:00",
+  "actualizado": "2026-12-08T20:13:39+00:00",
   "nombres": {
     "madrid_chamartin->elche_av": "Madrid Chamartín → Elche AV",
     "madrid_chamartin->alicante": "Madrid Chamartín → Alicante Terminal",
@@ -408,18 +408,18 @@
       "2026-12-11": 66.0
     },
     "madrid_atocha->elche_av": {
-      "2026-12-10": 38.0,
+      "2026-12-10": 49.0,
       "2026-12-11": 72.0
     },
     "elche_av->madrid_atocha": {
       "2026-12-08": 168.0,
-      "2026-12-14": 34.0,
-      "2026-12-15": 34.0
+      "2026-12-14": 38.0,
+      "2026-12-15": 38.0
     },
     "alicante->madrid_atocha": {
       "2026-12-08": 85.0,
-      "2026-12-14": 34.0,
-      "2026-12-15": 34.0
+      "2026-12-14": 38.0,
+      "2026-12-15": 38.0
     }
   }
 }
