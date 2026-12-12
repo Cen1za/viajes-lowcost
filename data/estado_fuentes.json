@@ -1,12 +1,28 @@
 {
-  "actualizado": "2026-12-11T21:21:43+00:00",
+  "actualizado": "2026-12-12T10:46:00+00:00",
   "fuentes": [
     {
       "fuente": "ouigo",
       "ok": true,
-      "ofertas": 295,
+      "ofertas": 68,
       "descartadas": 0,
-      "duracion_s": 624.44,
+      "duracion_s": 72.2,
+      "error": null
+    },
+    {
+      "fuente": "renfe",
+      "ok": false,
+      "ofertas": 0,
+      "descartadas": 0,
+      "duracion_s": 741.45,
+      "error": "TimeoutError: Locator.click: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#origin\").first\n | TimeoutError: Locator.click: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#origin\").first\n | TimeoutError: Locator.click: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#origin\").first\n"
+    },
+    {
+      "fuente": "edreams",
+      "ok": true,
+      "ofertas": 89,
+      "descartadas": 0,
+      "duracion_s": 207.67,
       "error": null
     }
   ]
