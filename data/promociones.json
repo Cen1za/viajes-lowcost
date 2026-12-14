@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T19:31:06",
+  "actualizado": "2026-12-14T21:31:14",
   "campanas": [
     {
       "huella": "e22de1905b1b",
@@ -26,10 +26,10 @@
       "desde": "2026-12-10"
     },
     {
-      "huella": "30633bcb99d1",
+      "huella": "19aefe5e56b1",
       "compania": "Renfe",
-      "texto": "Viaja con la tarifa 4 o más De 4 a 9 personas: compartís el viaje, las risas… y un 8% de descuento.",
-      "desde": "2026-10-28"
+      "texto": "Viaja con la tarifa 4 o más con un 25% de descuento De 4 a 9 personas, compartís el viaje y el ahorro con la tarifa 4 o más.",
+      "desde": "2026-12-14"
     }
   ]
 }
