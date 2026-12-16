@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-16T00:47:15+00:00",
+  "actualizado": "2026-12-16T01:06:05+00:00",
   "fuentes": [
     {
       "fuente": "ouigo",
       "ok": true,
-      "ofertas": 295,
+      "ofertas": 91,
       "descartadas": 0,
-      "duracion_s": 624.31,
+      "duracion_s": 96.2,
       "error": null
     }
   ]
