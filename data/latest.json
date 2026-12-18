@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T07:38:59+00:00",
+  "actualizado": "2026-12-18T08:06:30+00:00",
   "traslado_min": {
     "madrid_atocha": 0,
     "madrid_chamartin": 0,
@@ -584,24 +584,6 @@
       "url_busqueda": null
     },
     {
-      "fuente": "ouigo",
-      "operador": "Ouigo",
-      "sentido": "vuelta",
-      "origen": "Elche AV",
-      "destino": "Madrid Chamartín",
-      "origen_id": "elche_av",
-      "destino_id": "madrid_chamartin",
-      "fecha": "2026-12-21",
-      "salida": "07:03",
-      "llegada": "10:23",
-      "duracion_min": 200,
-      "precio": 42.0,
-      "tarifa": "Básica",
-      "plazas": 1,
-      "url": "https://www.ouigo.com/es/",
-      "url_busqueda": null
-    },
-    {
       "fuente": "edreams",
       "operador": "1 maleta de cabina",
       "sentido": "vuelta",
@@ -636,6 +618,24 @@
       "plazas": null,
       "url": "https://www.renfe.com/es/es",
       "url_busqueda": "https://www.edreams.es/travel/trains/?step=departure#results/type=O;from=110190675;to=1070286;dep=2026-12-21;adults=1;adultAges=30;buyPath=HOME_RAIL_TAB;internalSearch=true;trainSearch=true"
+    },
+    {
+      "fuente": "ouigo",
+      "operador": "Ouigo",
+      "sentido": "vuelta",
+      "origen": "Elche AV",
+      "destino": "Madrid Chamartín",
+      "origen_id": "elche_av",
+      "destino_id": "madrid_chamartin",
+      "fecha": "2026-12-21",
+      "salida": "07:03",
+      "llegada": "10:23",
+      "duracion_min": 200,
+      "precio": 45.0,
+      "tarifa": "Básica",
+      "plazas": null,
+      "url": "https://www.ouigo.com/es/",
+      "url_busqueda": null
     },
     {
       "fuente": "edreams",
@@ -2539,7 +2539,7 @@
       "salida": "07:03",
       "llegada": "10:23",
       "duracion_min": 200,
-      "precio": 39.0,
+      "precio": 42.0,
       "tarifa": "Básica",
       "plazas": null,
       "url": "https://www.ouigo.com/es/",
