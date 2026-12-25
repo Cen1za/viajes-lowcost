@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T19:55:41+00:00",
+  "actualizado": "2026-12-25T22:49:08+00:00",
   "traslado_min": {
     "madrid_atocha": 0,
     "madrid_chamartin": 0,
@@ -469,7 +469,7 @@
       "salida": "07:51",
       "llegada": "10:23",
       "duracion_min": 152,
-      "precio": 42.0,
+      "precio": 45.0,
       "tarifa": "Básica",
       "plazas": null,
       "url": "https://www.ouigo.com/es/",
@@ -566,24 +566,6 @@
       "url_busqueda": "https://www.edreams.es/travel/trains/?step=departure#results/type=O;from=9629;to=1070286;dep=2026-12-28;adults=1;adultAges=30;buyPath=HOME_RAIL_TAB;internalSearch=true;trainSearch=true"
     },
     {
-      "fuente": "ouigo",
-      "operador": "Ouigo",
-      "sentido": "vuelta",
-      "origen": "Elche AV",
-      "destino": "Madrid Chamartín",
-      "origen_id": "elche_av",
-      "destino_id": "madrid_chamartin",
-      "fecha": "2026-12-28",
-      "salida": "07:03",
-      "llegada": "10:23",
-      "duracion_min": 200,
-      "precio": 69.0,
-      "tarifa": "Básica",
-      "plazas": null,
-      "url": "https://www.ouigo.com/es/",
-      "url_busqueda": null
-    },
-    {
       "fuente": "edreams",
       "operador": "3 maletas",
       "sentido": "vuelta",
@@ -672,6 +654,24 @@
       "plazas": null,
       "url": "https://www.renfe.com/es/es",
       "url_busqueda": "https://www.edreams.es/travel/trains/?step=departure#results/type=O;from=110190675;to=1070286;dep=2026-12-28;adults=1;adultAges=30;buyPath=HOME_RAIL_TAB;internalSearch=true;trainSearch=true"
+    },
+    {
+      "fuente": "ouigo",
+      "operador": "Ouigo",
+      "sentido": "vuelta",
+      "origen": "Elche AV",
+      "destino": "Madrid Chamartín",
+      "origen_id": "elche_av",
+      "destino_id": "madrid_chamartin",
+      "fecha": "2026-12-28",
+      "salida": "07:03",
+      "llegada": "10:23",
+      "duracion_min": 200,
+      "precio": 75.0,
+      "tarifa": "Básica",
+      "plazas": null,
+      "url": "https://www.ouigo.com/es/",
+      "url_busqueda": null
     },
     {
       "fuente": "edreams",
@@ -3225,7 +3225,7 @@
       "duracion_min": 149,
       "precio": 15.0,
       "tarifa": "Básica",
-      "plazas": 5,
+      "plazas": 3,
       "url": "https://www.ouigo.com/es/",
       "url_busqueda": null
     },
@@ -5815,9 +5815,9 @@
       "salida": "08:15",
       "llegada": "10:37",
       "duracion_min": 142,
-      "precio": 9.0,
+      "precio": 13.0,
       "tarifa": "Básica",
-      "plazas": 1,
+      "plazas": null,
       "url": "https://www.ouigo.com/es/",
       "url_busqueda": null
     },
@@ -7923,7 +7923,7 @@
       "duracion_min": 149,
       "precio": 9.0,
       "tarifa": "Básica",
-      "plazas": null,
+      "plazas": 2,
       "url": "https://www.ouigo.com/es/",
       "url_busqueda": null
     },
