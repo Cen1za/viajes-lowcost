@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T20:10:05+00:00",
+  "actualizado": "2026-12-26T20:15:42+00:00",
   "traslado_min": {
     "madrid_atocha": 0,
     "madrid_chamartin": 0,
@@ -109,7 +109,7 @@
       "salida": "07:51",
       "llegada": "10:23",
       "duracion_min": 152,
-      "precio": 45.0,
+      "precio": 49.0,
       "tarifa": "Básica",
       "plazas": null,
       "url": "https://www.ouigo.com/es/",
