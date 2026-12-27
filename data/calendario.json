@@ -1,24 +1,24 @@
 {
-  "actualizado": "2026-12-26T23:14:51+00:00",
+  "actualizado": "2026-12-27T00:36:46+00:00",
   "nombres": {
     "madrid_chamartin->elche_av": "Madrid Chamartín → Elche AV",
     "madrid_chamartin->alicante": "Madrid Chamartín → Alicante Terminal",
     "elche_av->madrid_chamartin": "Elche AV → Madrid Chamartín",
     "alicante->madrid_chamartin": "Alicante Terminal → Madrid Chamartín",
-    "elche_av->madrid_atocha": "Elche AV → Madrid Puerta de Atocha",
-    "alicante->madrid_atocha": "Alicante Terminal → Madrid Puerta de Atocha",
     "madrid_atocha->elche_av": "Madrid Puerta de Atocha → Elche AV",
-    "madrid_atocha->alicante": "Madrid Puerta de Atocha → Alicante Terminal"
+    "madrid_atocha->alicante": "Madrid Puerta de Atocha → Alicante Terminal",
+    "elche_av->madrid_atocha": "Elche AV → Madrid Puerta de Atocha",
+    "alicante->madrid_atocha": "Alicante Terminal → Madrid Puerta de Atocha"
   },
   "sentidos": {
     "madrid_chamartin->elche_av": "ida",
     "madrid_chamartin->alicante": "ida",
     "elche_av->madrid_chamartin": "vuelta",
     "alicante->madrid_chamartin": "vuelta",
-    "elche_av->madrid_atocha": "vuelta",
-    "alicante->madrid_atocha": "vuelta",
     "madrid_atocha->elche_av": "ida",
-    "madrid_atocha->alicante": "ida"
+    "madrid_atocha->alicante": "ida",
+    "elche_av->madrid_atocha": "vuelta",
+    "alicante->madrid_atocha": "vuelta"
   },
   "operadores": {
     "madrid_chamartin->elche_av": {
@@ -133,14 +133,6 @@
       "2027-03-22": "Ouigo",
       "2027-03-23": "Ouigo"
     },
-    "elche_av->madrid_atocha": {
-      "2026-12-28": "3 maletas",
-      "2026-12-29": "3 maletas"
-    },
-    "alicante->madrid_atocha": {
-      "2026-12-28": "3 maletas",
-      "2026-12-29": "3 maletas"
-    },
     "madrid_atocha->elche_av": {
       "2026-12-31": "3 maletas",
       "2027-01-01": "3 maletas"
@@ -148,6 +140,14 @@
     "madrid_atocha->alicante": {
       "2026-12-31": "3 maletas",
       "2027-01-01": "3 maletas"
+    },
+    "elche_av->madrid_atocha": {
+      "2026-12-28": "3 maletas",
+      "2026-12-29": "3 maletas"
+    },
+    "alicante->madrid_atocha": {
+      "2026-12-28": "3 maletas",
+      "2026-12-29": "3 maletas"
     }
   },
   "horarios": {
@@ -263,14 +263,6 @@
       "2027-03-22": "13:39–16:08",
       "2027-03-23": "07:51–10:23"
     },
-    "elche_av->madrid_atocha": {
-      "2026-12-28": "16:14–19:17",
-      "2026-12-29": "16:14–19:17"
-    },
-    "alicante->madrid_atocha": {
-      "2026-12-28": "20:00–22:32",
-      "2026-12-29": "16:47–19:17"
-    },
     "madrid_atocha->elche_av": {
       "2026-12-31": "14:27–17:21",
       "2027-01-01": "14:27–17:21"
@@ -278,6 +270,14 @@
     "madrid_atocha->alicante": {
       "2026-12-31": "14:27–16:54",
       "2027-01-01": "14:27–16:54"
+    },
+    "elche_av->madrid_atocha": {
+      "2026-12-28": "16:14–19:17",
+      "2026-12-29": "16:14–19:17"
+    },
+    "alicante->madrid_atocha": {
+      "2026-12-28": "20:00–22:32",
+      "2026-12-29": "16:47–19:17"
     }
   },
   "rutas": {
@@ -393,14 +393,6 @@
       "2027-03-22": 9.0,
       "2027-03-23": 9.0
     },
-    "elche_av->madrid_atocha": {
-      "2026-12-28": 73.0,
-      "2026-12-29": 63.0
-    },
-    "alicante->madrid_atocha": {
-      "2026-12-28": 64.0,
-      "2026-12-29": 63.0
-    },
     "madrid_atocha->elche_av": {
       "2026-12-31": 84.0,
       "2027-01-01": 50.0
@@ -408,6 +400,14 @@
     "madrid_atocha->alicante": {
       "2026-12-31": 72.0,
       "2027-01-01": 50.0
+    },
+    "elche_av->madrid_atocha": {
+      "2026-12-28": 73.0,
+      "2026-12-29": 63.0
+    },
+    "alicante->madrid_atocha": {
+      "2026-12-28": 64.0,
+      "2026-12-29": 63.0
     }
   }
 }
